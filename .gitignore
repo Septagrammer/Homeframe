@@ -1,0 +1,24 @@
+# Local credentials and Home Assistant state
+.env
+.env.*
+!.env.example
+secrets.yaml
+secrets.yml
+configuration.yaml
+configuration.yml
+*.pem
+*.key
+*.p12
+*.mobileprovision
+keychain-export*
+credentials*
+tokens*
+
+# Local sockets, logs, and macOS/Xcode user state
+*.sock
+*.log
+.DS_Store
+DerivedData/
+build/
+xcuserdata/
+*.xcuserstate
